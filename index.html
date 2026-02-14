@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Official Application – Best Homeboy</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        font-family: "Georgia", serif;
+        background: 
+            linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url("C:/Users/MAMATA/Desktop/demo html/side-view-bouquet-pink-color-alstroemeria-flowers-isolated-black-background.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+    }
+
+    .container, .certificate, .final-screen {
+        background: rgba(0, 0, 0, 0.65);
+        padding: 30px 40px;
+        border-radius: 12px;
+        width: 520px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(255, 182, 193, 0.6);
+    }
+
+    h1, h2 {
+        color: #ffb6c1;
+        text-transform: uppercase;
+        text-shadow: 0 0 8px #000;
+    }
+
+    .details p, .terms {
+        background: rgba(255,255,255,0.15);
+        padding: 8px;
+        border-radius: 6px;
+        margin: 8px 0;
+    }
+
+    .buttons {
+        margin-top: 25px;
+        position: relative;
+        height: 60px;
+    }
+
+    button {
+        padding: 10px 22px;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        position: absolute;
+        box-sizing: border-box;
+    }
+
+    #yesBtn {
+        left: 120px;
+        background: #ff69b4;
+        color: #000;
+        font-weight: bold;
+    }
+
+    #noBtn {
+        width: 90px;
+        height: 42px;
+        background: #444;
+        color: #fff;
+        right: 120px;
+    }
+
+    .certificate, .final-screen {
+        display: none;
+        background: rgba(255,255,255,0.95);
+        color: #000;
+    }
+
+    .highlight {
+        background: #ffe4ec;
+        padding: 8px;
+        border-radius: 6px;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    .note {
+        margin-top: 18px;
+        font-size: 16px;
+        color: #c2185b;
+        font-weight: bold;
+        background: #ffd6e5;
+        padding: 8px;
+        border-radius: 6px;
+    }
+
+    .continue-btn {
+        margin-top: 15px;
+        position: static;
+        background: #ff69b4;
+        color: #000;
+        font-weight: bold;
+    }
+
+    .final-text {
+        font-size: 22px;
+        font-weight: bold;
+        color: #c2185b;
+        background: #ffe4ec;
+        padding: 20px;
+        border-radius: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- APPLICATION SCREEN -->
+<div class="container" id="application">
+    <h1>Official Application</h1>
+
+    <div class="details">
+        <p><strong>Position:</strong> Best Homeboy</p>
+        <p><strong>Applicant Name:</strong> Amlaan</p>
+        <p><strong>Date of Filing:</strong> 14th February 2026</p>
+    </div>
+
+    <div class="terms">
+        By checking a box below, the Recipient acknowledges that the Applicant
+        is entitled to priority seating on the couch, first dibs on the snacks,
+        and honorary <strong>"Best Homeboy"</strong> status for the remainder of the calendar year.
+    </div>
+
+    <h3>Final Decision</h3>
+
+    <div class="buttons">
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+    </div>
+</div>
+
+<!-- CERTIFICATE SCREEN -->
+<div class="certificate" id="certificate">
+    <h2>Certificate of Approval</h2>
+
+    <p class="highlight">
+        This certifies that <strong>Amlaan</strong> has been officially approved
+        for the prestigious position of <strong>Best Homeboy</strong>.
+    </p>
+
+    <p><strong>Effective Date:</strong> 14th February 2026</p>
+    <p><strong>Ending Date:</strong> Till Eternity ♾️</p>
+
+    <p class="highlight">
+        All couch rights, snack privileges, and legendary status are hereby granted.
+    </p>
+
+    <div class="note">
+        📸 Send screenshot to sender
+    </div>
+
+    <button class="continue-btn" id="continueBtn">Continue...</button>
+</div>
+
+<!-- FINAL APOLOGY SCREEN -->
+<div class="final-screen" id="finalScreen">
+    <div class="final-text">
+        THIS WON’T HAPPEN AGAIN BACHA  
+        I’M REALLY REALLY SORRYY 🥺💗🙈
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const continueBtn = document.getElementById("continueBtn");
+
+    const app = document.getElementById("application");
+    const cert = document.getElementById("certificate");
+    const finalScreen = document.getElementById("finalScreen");
+
+    noBtn.addEventListener("mouseenter", () => {
+        noBtn.style.right = "auto";
+        noBtn.style.left = Math.random() * 350 + "px";
+        noBtn.style.top = Math.random() * 40 + "px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+        app.style.display = "none";
+        cert.style.display = "block";
+    });
+
+    continueBtn.addEventListener("click", () => {
+        cert.style.display = "none";
+        finalScreen.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
